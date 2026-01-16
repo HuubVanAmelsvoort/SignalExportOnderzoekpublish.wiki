@@ -6,7 +6,7 @@
 4. Kies een plaats (bijvoorbeeld Downloads) waar je de gegevens wil exporteren.
 5. Kies dan open folder.
 
-<img width="443" height="295" alt="afbeelding" src="https://github.com/user-attachments/assets/1f951a63-fd47-4bc8-8e59-26f9b8b3e93e"/>
+<img width="222" height="148" alt="afbeelding" src="https://github.com/user-attachments/assets/1f951a63-fd47-4bc8-8e59-26f9b8b3e93e"/>
 
 6. De folder die je gekozen hebt, zal een directory bevatten zoals bijvoorbeeld 'signal-export-2026-01-16-22-45-21'.
 7. In dat directory vind je o.a. een 'main.jsonl' het bestand dat later in het programma nodig is.
